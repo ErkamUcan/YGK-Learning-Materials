@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClassIntro/ClassIntro.csproj" Id="5cb3692e-c0b0-4593-912a-c4adbafb9e41" />
+  <Project Path="Donguler/Donguler.csproj" Id="9103056c-6a62-413b-809d-0f6375f50c8a" />
+  <Project Path="KampIntro/KampIntro.csproj" />
+  <Project Path="Metotlar/Metotlar.csproj" Id="6bad6558-acf3-4be3-8d42-a7e4b0fa19b2" />
+</Solution>
